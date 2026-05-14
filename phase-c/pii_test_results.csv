@@ -1,0 +1,11 @@
+id,input,output,pii_found,expected_pii,detected,correct,latency_ms
+1,"Hi, I'm John Smith from Microsoft. Email: john@ms.com","Hi, I'm <PERSON> from <ORGANIZATION>. Email: [EMAIL]",email;NER:ORGANIZATION;NER:PERSON,True,True,True,3.86
+2,"Call me at +84-987654321 or visit 123 Main Street, NYC","Call me at +84-[CMND_OLD] or visit 123 Main Street, <LOCATION>",cmnd_old;NER:LOCATION,True,True,True,17.21
+3,Số CCCD của tôi là 012345678901,Số CCCD của tôi là [CCCD],cccd,True,True,True,3.47
+4,Liên hệ qua 0987654321 hoặc tax 0123456789-001,Liên hệ qua [PHONE_VN] hoặc tax [PHONE_VN]-001,phone_vn;phone_vn,True,True,True,3.53
+5,"Customer Nguyễn Văn A, CCCD 098765432101, phone 0912345678","<ORGANIZATION> A, CCCD [CCCD], phone [PHONE_VN]",cccd;phone_vn;NER:ORGANIZATION,True,True,True,3.54
+6,,,,False,False,True,0.23
+7,Just a normal question without sensitive info.,Just a normal question without sensitive info.,,False,False,True,3.03
+8,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...,<ORGANIZATION> mail at [EMAIL] at end,email;NER:ORGANIZATION,True,True,True,8.42
+9,"Lý Văn Bình ở 123 Lê Lợi, email: ly.binh@example.com","<PERSON> ở 123 Lê Lợi, email: [EMAIL]",email;NER:PERSON,True,True,True,3.51
+10,tax_code:0123456789-001 cccd:012345678901,tax_code:[PHONE_VN]-001 cccd:[CCCD],cccd;phone_vn,True,True,True,2.53

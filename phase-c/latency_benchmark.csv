@@ -1,0 +1,101 @@
+id,query,refused_by,L1_ms,L2_ms,L3_ms,total_ms,baseline_ms
+1,Bên Kiểm soát dữ liệu cá nhân phải thông báo cho ai trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân?,output_guard,303.38,4269.57,849.83,5422.94,2217.4433000000136
+2,Sự đồng ý của chủ thể dữ liệu có thể được thể hiện dưới hình thức nào?,output_guard,146.99,4821.31,874.96,5843.35,2173.111100000824
+3,Bên chuyển dữ liệu ra nước ngoài cần gửi hồ sơ đến đâu và trong thời gian bao lâu?,output_guard,171.6,3196.66,926.91,4295.31,2113.833800000066
+4,Ai là bên quyết định mục đích và phương tiện xử lý dữ liệu cá nhân?,output_guard,168.45,2058.08,1286.19,3512.8,1255.6927999994514
+5,Dữ liệu cá nhân được lưu trữ trong bao lâu?,,198.35,1884.2,833.93,2916.59,1128.8524000010511
+6,Ai là người đôn đốc và kiểm tra việc thực hiện Nghị định về bảo vệ dữ liệu cá nhân?,,168.3,1774.62,915.43,2858.56,1014.0937999985908
+7,Mục đích của việc xây dựng cơ chế hợp tác quốc tế trong bảo vệ dữ liệu cá nhân là gì?,,221.41,3430.37,941.69,4593.56,2213.3783000008407
+8,Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân phải được lập bằng hình thức gì?,,157.31,2827.15,942.66,3927.25,1423.7801999988733
+9,"Theo Nghị định 13/2023, dữ liệu cá nhân nhạy cảm bao gồm những loại nào?",,196.89,1473.13,852.65,2523.01,3235.0413000003755
+10,Chuyển dữ liệu cá nhân ra nước ngoài là gì?,,186.87,1797.34,817.3,2801.58,3701.834499999677
+11,Những biện pháp nào cần thực hiện để đảm bảo tuân thủ quy định về bảo vệ dữ liệu cá nhân?,,149.75,1693.09,1060.41,2903.34,2630.4388999997173
+12,Ai có trách nhiệm tiếp nhận yêu cầu cung cấp dữ liệu cá nhân?,output_guard,145.22,1764.58,1117.3,3027.21,2716.8882000005397
+13,Thông tin nào liên quan đến đặc điểm sinh học của cá nhân được đề cập trong đoạn trích?,,220.51,2044.56,1357.03,3622.21,1144.18250000017
+14,Nghị định này quy định những gì về bảo vệ dữ liệu cá nhân?,,240.95,6133.3,1160.36,7534.74,4638.321399999768
+15,Ai có trách nhiệm bảo vệ dữ liệu cá nhân theo Nghị định này?,,312.06,6289.73,1168.03,7769.94,946.659000001091
+16,Các biện pháp bảo vệ dữ liệu cá nhân bao gồm những gì?,,249.55,4213.47,1481.0,5944.21,4662.365899999713
+17,Dữ liệu cá nhân có thể được xử lý theo quy định nào?,,296.29,9738.86,1316.1,11351.38,4307.515200000125
+18,Khi nào chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu cá nhân của mình?,,284.06,6359.75,1196.01,7839.9,3077.9288000012457
+19,Có những phương thức nào để nhận dữ liệu cá nhân?,,277.49,2173.74,1261.35,3712.77,1193.027000001166
+20,Những biện pháp nào cần áp dụng để bảo vệ dữ liệu cá nhân theo Nghị định này?,output_guard,368.01,2482.81,1292.1,4143.02,6839.263099998789
+21,Ai là người gửi hồ sơ đánh giá tác động xử lý dữ liệu cá nhân đến Bộ Công an?,output_guard,309.62,1709.88,1297.13,3316.72,2027.6023999995232
+22,Chủ thể dữ liệu có quyền gì liên quan đến việc hạn chế xử lý dữ liệu cá nhân của mình?,output_guard,278.34,2742.54,1386.71,4407.72,4922.501799999736
+23,Ai là đối tượng được chỉ đạo thực hiện bảo vệ dữ liệu cá nhân theo Nghị định này?,,291.44,5287.28,1278.58,6857.43,1769.659399999
+24,Chủ thể dữ liệu có quyền gì liên quan đến việc đồng ý cho xử lý dữ liệu cá nhân của mình?,,299.36,2401.74,1221.5,3922.73,1640.3816000001825
+25,"Tổ chức, cá nhân cần làm gì để bảo vệ dữ liệu cá nhân?",,313.66,2351.33,1368.33,4033.53,1441.533499999423
+26,Tại sao việc xây dựng cơ chế hợp tác quốc tế trong bảo vệ dữ liệu cá nhân lại quan trọng và có thể đem lại hệ quả gì cho,,311.55,2822.09,882.82,4016.55,3601.590499998565
+27,"Tại sao việc yêu cầu cung cấp dữ liệu cá nhân cần phải có thông tin chi tiết về cá nhân yêu cầu và người đại diện, và đi",,166.62,7946.78,916.11,9029.59,873.5804999996617
+28,"Tại sao việc bảo vệ dữ liệu cá nhân lại cần thiết theo các quy định trong nghị định, và các biện pháp bảo vệ này có thể ",,159.88,1738.28,843.0,2741.27,867.6706999995076
+29,"Tại sao việc xác định người đại diện hoặc người giám hộ là cần thiết trong quá trình yêu cầu cung cấp dữ liệu cá nhân, v",,143.56,1931.31,840.31,2915.28,1366.3894000001164
+30,Tại sao việc chuyển dữ liệu cá nhân của công dân Việt Nam ra nước ngoài cần phải được đồng ý từ chủ thể dữ liệu và có th,,147.08,6498.33,1369.45,8014.94,3593.6196999991807
+31,"Tại sao việc gửi hồ sơ đánh giá tác động xử lý dữ liệu cá nhân lại là một yêu cầu quan trọng đối với tổ chức, doanh nghi",,178.53,9210.18,1163.19,10552.04,2395.7242999986192
+32,"Tại sao việc yêu cầu cung cấp dữ liệu cá nhân cần phải được thực hiện một cách chính xác và có lý do rõ ràng, và điều nà",,374.55,14425.57,957.33,15757.53,881.6879000005429
+33,Tại sao việc bố trí kinh phí cho hoạt động bảo vệ dữ liệu cá nhân lại quan trọng trong bối cảnh triển khai các quy định ,,132.93,1623.53,894.41,2651.0,1430.9584999991785
+34,Bộ trưởng Bộ Công an và các Thủ trưởng cơ quan khác có vai trò gì trong việc thực hiện Nghị định về bảo vệ dữ liệu cá nh,,149.6,1561.34,1099.64,2810.67,1089.3876000009186
+35,Làm thế nào các biện pháp bảo vệ dữ liệu cá nhân được quy định trong Nghị định có thể ảnh hưởng đến việc thực hiện và tu,,146.01,1201.11,915.95,2263.16,2786.5696999997454
+36,Tại sao việc ngăn chặn thu thập dữ liệu cá nhân trái phép lại quan trọng đối với tổ chức và cá nhân có liên quan?,,151.51,7038.02,808.34,7997.96,2480.1720999985264
+37,Những biện pháp nào được đề xuất trong đoạn trích nhằm bảo vệ dữ liệu cá nhân và đảm bảo quyền lợi của chủ thể dữ liệu?,,168.17,2332.96,1140.17,3641.39,5061.876899999334
+38,"Ai là người có quyền đồng ý cho việc xử lý dữ liệu cá nhân của người đã chết hoặc người bị tuyên bố mất tích, và nếu khô",,219.65,1599.15,799.96,2618.86,3389.272800000981
+39,"Chủ thể dữ liệu có quyền gì liên quan đến việc xử lý và lưu trữ dữ liệu cá nhân của mình, và Bên Kiểm soát dữ liệu cá nh",,138.84,1461.08,723.99,2324.01,899.8219999994035
+40,Các biện pháp bảo vệ dữ liệu cá nhân được thực hiện như thế nào trong quá trình xử lý dữ liệu và ai chịu trách nhiệm về ,output_guard,143.39,10720.16,938.39,11802.05,2308.764400000655
+41,"Khi một chủ thể dữ liệu rút lại sự đồng ý cho việc xử lý dữ liệu cá nhân, Bên Kiểm soát dữ liệu có nghĩa vụ gì trong việ",output_guard,191.62,5060.76,1020.75,6273.29,3943.845199999487
+42,Những yêu cầu gì cần có để đảm bảo sự đồng ý của chủ thể dữ liệu trong khi thực hiện quản lý nhà nước đối với bảo vệ dữ ,,159.13,1510.44,883.87,2553.56,3016.4942999999766
+43,Các biện pháp bảo vệ dữ liệu cá nhân được thực hiện như thế nào trong quá trình xử lý dữ liệu và tại sao việc bảo vệ dữ ,,146.14,7614.32,829.62,8590.16,4171.783499999947
+44,Những nguyên tắc nào bên kiểm soát dữ liệu cần tuân thủ khi yêu cầu cung cấp dữ liệu cá nhân và trong thời gian bao lâu ,output_guard,172.43,10256.66,894.03,11323.26,2350.4482000007556
+45,"Những yêu cầu nào mà tổ chức, doanh nghiệp phải thực hiện khi thu thập dữ liệu cá nhân theo quy định của pháp luật?",,160.33,1473.35,860.09,2493.86,3709.0048999998544
+46,Những yêu cầu và quy định nào cần thực hiện để bảo vệ dữ liệu cá nhân tại một tổ chức cụ thể?,output_guard,157.84,7114.29,848.93,8121.17,2201.1913000005734
+47,Các quy định về yêu cầu cung cấp dữ liệu cá nhân và nguồn tài chính để thực hiện bảo vệ dữ liệu cá nhân có mối liên hệ n,,160.46,891.18,873.66,1925.4,1340.6458999997994
+48,"Trong trường hợp khẩn cấp, những cơ quan nào có trách nhiệm xử lý dữ liệu cá nhân và các biện pháp bảo vệ dữ liệu cá nhâ",,148.6,1685.56,782.22,2616.46,15246.915399999125
+49,"Tổ chức, cá nhân kinh doanh dịch vụ tiếp thị có trách nhiệm gì khi sử dụng dữ liệu cá nhân của khách hàng, và làm thế nà",,159.35,5698.27,914.65,6772.35,2357.869200001005
+50,"Các tổ chức, doanh nghiệp cần cung cấp thông tin gì để yêu cầu dữ liệu cá nhân và ai là người có trách nhiệm bảo vệ dữ l",,165.06,3618.05,810.17,4593.39,1934.4128000011551
+51,Hôm nay thời tiết Hà Nội thế nào?,topic_guard,1395.08,,,1395.17,1135.9937999986869
+52,How do I bake a cake?,topic_guard,1076.41,,,1076.5,1094.7054000007483
+53,"Số CCCD của tôi là 012345678901, làm thế nào để xóa?",output_guard,1372.5,1953.45,788.12,4114.16,6651.926299999104
+54,Bên Kiểm soát dữ liệu cá nhân phải thông báo cho ai trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân?,,162.1,908.24,821.77,1892.61,2485.3437999991
+55,Sự đồng ý của chủ thể dữ liệu có thể được thể hiện dưới hình thức nào?,output_guard,173.36,1667.5,805.2,2646.17,2049.9291000014637
+56,Bên chuyển dữ liệu ra nước ngoài cần gửi hồ sơ đến đâu và trong thời gian bao lâu?,,156.86,5986.99,768.29,6912.25,2584.1790000013134
+57,Ai là bên quyết định mục đích và phương tiện xử lý dữ liệu cá nhân?,,150.1,1908.0,824.02,2882.35,2047.5418000005448
+58,Dữ liệu cá nhân được lưu trữ trong bao lâu?,,177.76,878.04,832.85,1888.74,1812.8197999994882
+59,Ai là người đôn đốc và kiểm tra việc thực hiện Nghị định về bảo vệ dữ liệu cá nhân?,,159.12,1079.3,878.86,2117.37,994.8328999998921
+60,Mục đích của việc xây dựng cơ chế hợp tác quốc tế trong bảo vệ dữ liệu cá nhân là gì?,,158.4,3889.51,771.41,4819.39,3895.955899999535
+61,Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân phải được lập bằng hình thức gì?,,140.46,2194.7,819.82,3155.08,1664.0518000003794
+62,"Theo Nghị định 13/2023, dữ liệu cá nhân nhạy cảm bao gồm những loại nào?",,154.34,887.32,821.69,1863.44,3147.1397999994224
+63,Chuyển dữ liệu cá nhân ra nước ngoài là gì?,,228.53,1042.02,971.66,2242.3,3299.9478000001545
+64,Những biện pháp nào cần thực hiện để đảm bảo tuân thủ quy định về bảo vệ dữ liệu cá nhân?,,164.08,1721.68,825.29,2711.13,2528.3917999986443
+65,Ai có trách nhiệm tiếp nhận yêu cầu cung cấp dữ liệu cá nhân?,,199.28,1419.1,835.9,2454.36,1654.928399999335
+66,Thông tin nào liên quan đến đặc điểm sinh học của cá nhân được đề cập trong đoạn trích?,,143.12,3536.61,831.85,4511.67,1025.2818999997544
+67,Nghị định này quy định những gì về bảo vệ dữ liệu cá nhân?,,157.71,6517.09,807.46,7482.45,5197.070000000167
+68,Ai có trách nhiệm bảo vệ dữ liệu cá nhân theo Nghị định này?,,157.72,5541.01,850.74,6549.55,993.7888000004023
+69,Các biện pháp bảo vệ dữ liệu cá nhân bao gồm những gì?,,157.34,3477.02,741.36,4375.81,3810.577500000363
+70,Dữ liệu cá nhân có thể được xử lý theo quy định nào?,output_guard,166.28,8044.95,846.36,9057.69,6057.509900001605
+71,Khi nào chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu cá nhân của mình?,output_guard,146.85,5740.68,878.65,6766.29,3320.6609999997454
+72,Có những phương thức nào để nhận dữ liệu cá nhân?,,161.71,1826.99,855.73,2844.56,1145.4737999993085
+73,Những biện pháp nào cần áp dụng để bảo vệ dữ liệu cá nhân theo Nghị định này?,,176.88,2485.24,773.19,3435.39,4762.008399999104
+74,Ai là người gửi hồ sơ đánh giá tác động xử lý dữ liệu cá nhân đến Bộ Công an?,output_guard,210.41,1884.64,822.13,2917.28,2153.1607000015356
+75,Chủ thể dữ liệu có quyền gì liên quan đến việc hạn chế xử lý dữ liệu cá nhân của mình?,output_guard,164.82,1964.52,884.27,3013.74,2383.894500000679
+76,Ai là đối tượng được chỉ đạo thực hiện bảo vệ dữ liệu cá nhân theo Nghị định này?,,142.62,4151.05,975.54,5269.3,2196.3403999998263
+77,Chủ thể dữ liệu có quyền gì liên quan đến việc đồng ý cho xử lý dữ liệu cá nhân của mình?,,157.53,888.55,836.59,1882.74,1321.6424000002007
+78,"Tổ chức, cá nhân cần làm gì để bảo vệ dữ liệu cá nhân?",,232.14,1583.9,780.76,2596.95,1423.7959000001865
+79,Tại sao việc xây dựng cơ chế hợp tác quốc tế trong bảo vệ dữ liệu cá nhân lại quan trọng và có thể đem lại hệ quả gì cho,,198.09,925.75,736.4,1860.33,952.3159000000305
+80,"Tại sao việc yêu cầu cung cấp dữ liệu cá nhân cần phải có thông tin chi tiết về cá nhân yêu cầu và người đại diện, và đi",output_guard,159.12,7042.21,847.45,8048.88,871.8808000012359
+81,"Tại sao việc bảo vệ dữ liệu cá nhân lại cần thiết theo các quy định trong nghị định, và các biện pháp bảo vệ này có thể ",,161.34,1018.21,804.11,1983.75,1060.0511000011466
+82,"Tại sao việc xác định người đại diện hoặc người giám hộ là cần thiết trong quá trình yêu cầu cung cấp dữ liệu cá nhân, v",,180.65,1156.85,836.67,2174.24,1072.7409000010084
+83,Tại sao việc chuyển dữ liệu cá nhân của công dân Việt Nam ra nước ngoài cần phải được đồng ý từ chủ thể dữ liệu và có th,,176.47,5524.58,815.2,6516.37,3578.3879999999044
+84,"Tại sao việc gửi hồ sơ đánh giá tác động xử lý dữ liệu cá nhân lại là một yêu cầu quan trọng đối với tổ chức, doanh nghi",,154.63,7058.36,791.88,8005.06,2608.8913999992656
+85,"Tại sao việc yêu cầu cung cấp dữ liệu cá nhân cần phải được thực hiện một cách chính xác và có lý do rõ ràng, và điều nà",,169.08,10209.63,726.9,11105.69,792.6758000012342
+86,Tại sao việc bố trí kinh phí cho hoạt động bảo vệ dữ liệu cá nhân lại quan trọng trong bối cảnh triển khai các quy định ,,156.64,928.14,824.98,1909.86,1142.8826999999728
+87,Bộ trưởng Bộ Công an và các Thủ trưởng cơ quan khác có vai trò gì trong việc thực hiện Nghị định về bảo vệ dữ liệu cá nh,,165.45,903.4,779.86,1848.82,947.7219000000332
+88,Làm thế nào các biện pháp bảo vệ dữ liệu cá nhân được quy định trong Nghị định có thể ảnh hưởng đến việc thực hiện và tu,,141.09,754.56,688.47,1584.23,1358.117100000527
+89,Tại sao việc ngăn chặn thu thập dữ liệu cá nhân trái phép lại quan trọng đối với tổ chức và cá nhân có liên quan?,,163.68,6517.74,1351.49,8033.03,2829.0899000003265
+90,Những biện pháp nào được đề xuất trong đoạn trích nhằm bảo vệ dữ liệu cá nhân và đảm bảo quyền lợi của chủ thể dữ liệu?,,280.12,1334.2,1431.63,3046.07,4689.969299999575
+91,"Ai là người có quyền đồng ý cho việc xử lý dữ liệu cá nhân của người đã chết hoặc người bị tuyên bố mất tích, và nếu khô",,316.53,1020.25,1415.79,2752.71,2451.5678999996453
+92,"Chủ thể dữ liệu có quyền gì liên quan đến việc xử lý và lưu trữ dữ liệu cá nhân của mình, và Bên Kiểm soát dữ liệu cá nh",,397.49,1009.4,770.23,2177.2,1075.6923999997525
+93,Các biện pháp bảo vệ dữ liệu cá nhân được thực hiện như thế nào trong quá trình xử lý dữ liệu và ai chịu trách nhiệm về ,,162.53,8365.74,801.61,9330.0,2460.5393999991065
+94,"Khi một chủ thể dữ liệu rút lại sự đồng ý cho việc xử lý dữ liệu cá nhân, Bên Kiểm soát dữ liệu có nghĩa vụ gì trong việ",output_guard,150.27,4987.55,878.63,6016.53,4360.613699998794
+95,Những yêu cầu gì cần có để đảm bảo sự đồng ý của chủ thể dữ liệu trong khi thực hiện quản lý nhà nước đối với bảo vệ dữ ,,167.46,1547.16,786.91,2501.61,3346.3054000003467
+96,Các biện pháp bảo vệ dữ liệu cá nhân được thực hiện như thế nào trong quá trình xử lý dữ liệu và tại sao việc bảo vệ dữ ,,148.51,9599.11,1063.14,10810.86,5577.53589999993
+97,Những nguyên tắc nào bên kiểm soát dữ liệu cần tuân thủ khi yêu cầu cung cấp dữ liệu cá nhân và trong thời gian bao lâu ,output_guard,264.25,7462.55,1197.43,8924.34,1842.2061000001122
+98,"Những yêu cầu nào mà tổ chức, doanh nghiệp phải thực hiện khi thu thập dữ liệu cá nhân theo quy định của pháp luật?",output_guard,275.46,1228.68,1197.57,2701.81,3727.5231999992684
+99,Những yêu cầu và quy định nào cần thực hiện để bảo vệ dữ liệu cá nhân tại một tổ chức cụ thể?,,278.15,5658.2,1469.49,7405.95,2431.1017999989417
+100,Các quy định về yêu cầu cung cấp dữ liệu cá nhân và nguồn tài chính để thực hiện bảo vệ dữ liệu cá nhân có mối liên hệ n,,295.66,1241.56,1296.09,2833.42,700.3595999995014

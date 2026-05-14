@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.claude/
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
+# Runtime artifacts (regenerated on each run)
+embeddings_cache.json
+phase-c/audit_log.jsonl
+phase-a/rag_runs.csv

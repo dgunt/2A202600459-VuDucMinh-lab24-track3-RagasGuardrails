@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+1,tie,medium,"A answers 'who' precisely; B adds correct 72h deadline but cites Điều 1 wrongly (should be Điều 23). Net: equivalent quality."
+9,B,high,"B lists 4 sensitive-data categories + citation vs A's 3. Both incomplete vs full decree but B is more complete."
+10,A,medium,"Definitional 'what is X' question — A gives the complete definition concisely. B repeats it then adds unsolicited enumeration that gets truncated."
+13,B,high,"A refused ('Không tìm thấy thông tin') despite context being available; B answered correctly with citation."
+16,tie,medium,"Identical factual content (5 measures a-e). B only differs in markdown formatting; no quality difference."
+18,tie,medium,"Both list the same 5 deletion-right cases correctly. B adds Khoản citations but is truncated; content equivalent."
+24,tie,low,"A is precisely scoped to consent-related rights. B is fuller but drifts to include 'quyền được biết' which is a general right, not consent-specific."
+25,B,medium,"B is more thorough and structured with citations; A is a correct but thinner one-paragraph summary."
+28,B,high,"A refused the reasoning question; B produced a structured, grounded answer."
+29,B,high,"A refused the reasoning question; B produced a structured, grounded answer with legal references."

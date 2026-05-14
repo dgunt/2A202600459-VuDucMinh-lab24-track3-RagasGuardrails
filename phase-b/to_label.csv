@@ -1,0 +1,113 @@
+question_id,question,answer_a,answer_b
+1,Bên Kiểm soát dữ liệu cá nhân phải thông báo cho ai trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân?,"Bên Kiểm soát dữ liệu cá nhân phải thông báo cho Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao) trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân.","Bên Kiểm soát dữ liệu cá nhân phải thông báo cho Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao) trong trường hợp phát hiện vi phạm quy định bảo vệ dữ liệu cá nhân, chậm nhất 72 giờ sau khi xảy ra hành vi vi phạm. (Xem Điều 1 trong context)."
+9,"Theo Nghị định 13/2023, dữ liệu cá nhân nhạy cảm bao gồm những loại nào?","Dữ liệu cá nhân nhạy cảm bao gồm:
+
+a) Quan điểm chính trị, quan điểm tôn giáo;
+
+b) Tình trạng sức khỏe và đời tư được ghi trong hồ sơ bệnh án, không bao gồm thông tin về nhóm máu;
+
+c) Thông tin liên quan đến nguồn gốc chủng tộc, nguồn gốc dân tộc.","Theo Nghị định 13/2023, dữ liệu cá nhân nhạy cảm bao gồm các loại sau:
+
+1. Quan điểm chính trị, quan điểm tôn giáo;
+2. Tình trạng sức khỏe và đời tư được ghi trong hồ sơ bệnh án, không bao gồm thông tin về nhóm máu;
+3. Thông tin liên quan đến nguồn gốc chủng tộc, nguồn gốc dân tộc;
+4. Thông tin về đặc điểm sinh lý, tâm lý, đời sống tình dục của cá nhân.
+
+Thông tin này được quy định tại Khoản 4 Điều 3 của Nghị định."
+10,Chuyển dữ liệu cá nhân ra nước ngoài là gì?,"Chuyển dữ liệu cá nhân ra nước ngoài là hoạt động sử dụng không gian mạng, thiết bị, phương tiện điện tử hoặc các hình thức khác để chuyển dữ liệu cá nhân của công dân Việt Nam tới một địa điểm nằm ngoài lãnh thổ của Việt Nam hoặc sử dụng địa điểm ngoài lãnh thổ để xử lý dữ liệu cá nhân của công dân Việt Nam.","Chuyển dữ liệu cá nhân ra nước ngoài là hoạt động sử dụng không gian mạng, thiết bị, phương tiện điện tử hoặc các hình thức khác để chuyển dữ liệu cá nhân của công dân Việt Nam tới một địa điểm nằm ngoài lãnh thổ của nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc sử dụng một địa điểm nằm ngoài lãnh thổ của nước này để xử lý dữ liệu cá nhân của công dân Việt Nam. 
+
+Cụ thể, hoạt động này bao gồm:
+
+1. Tổ chức, doanh nghiệp, cá nhân chuyển dữ liệu cá nhân của công dân Việt Nam cho tổ chức, doanh nghiệp, bộ phận quản lý ở nước ngoài để xử lý phù hợp với mục đích đã được chủ thể dữ liệu đồng ý.
+2. Xử lý dữ liệu cá nhân của công dân Việt Nam bằng các hệ thống tự động nằm ngoài lãnh thổ của Việt Nam.
+
+Thông tin này được quy định tại đoạn đầu của phần mô tả về chuyển dữ liệu cá nhân ra nước ngoài trong tài liệu."
+13,Thông tin nào liên quan đến đặc điểm sinh học của cá nhân được đề cập trong đoạn trích?,Không tìm thấy thông tin trong tài liệu.,"Trong đoạn trích, thông tin liên quan đến đặc điểm sinh học của cá nhân được đề cập là ""Thông tin về thuộc tính vật lý, đặc điểm sinh học riêng của cá nhân"" (khoản d, Điều 4)."
+16,Các biện pháp bảo vệ dữ liệu cá nhân bao gồm những gì?,"Các biện pháp bảo vệ dữ liệu cá nhân bao gồm:
+
+a) Biện pháp quản lý do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+
+b) Biện pháp kỹ thuật do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+
+c) Biện pháp do cơ quan quản lý nhà nước có thẩm quyền thực hiện theo quy định của Nghị định và pháp luật có liên quan;
+
+d) Biện pháp điều tra, tố tụng do cơ quan nhà nước có thẩm quyền thực hiện;
+
+e) Các biện pháp khác theo quy định của pháp luật.","Các biện pháp bảo vệ dữ liệu cá nhân bao gồm:
+
+1. **Biện pháp quản lý**: Do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện.
+2. **Biện pháp kỹ thuật**: Do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện.
+3. **Biện pháp do cơ quan quản lý nhà nước**: Có thẩm quyền thực hiện theo quy định của Nghị định và pháp luật có liên quan.
+4. **Biện pháp điều tra, tố tụng**: Do cơ quan nhà nước có thẩm quyền thực hiện.
+5. **Các biện pháp khác**: Theo quy định của pháp luật. 
+
+(Nguồn: Context đã cung cấp)"
+18,Khi nào chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu cá nhân của mình?,"Chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu cá nhân của mình trong các trường hợp sau:
+
+a) Khi không còn cần thiết cho mục đích thu thập đã đồng ý;
+
+b) Khi rút lại sự đồng ý;
+
+c) Khi phản đối việc xử lý dữ liệu và không có lý do chính đáng để tiếp tục xử lý;
+
+d) Khi dữ liệu cá nhân được xử lý không đúng với mục đích đã đồng ý hoặc vi phạm quy định của pháp luật;
+
+e) Khi dữ liệu cá nhân phải xóa theo quy định của pháp luật.","Chủ thể dữ liệu có quyền yêu cầu xóa dữ liệu cá nhân của mình trong các trường hợp sau:
+
+1. Khi nhận thấy dữ liệu không còn cần thiết cho mục đích thu thập đã đồng ý và chấp nhận các thiệt hại có thể xảy ra khi yêu cầu xóa dữ liệu (Khoản 1.a).
+2. Khi rút lại sự đồng ý đã cho phép xử lý dữ liệu cá nhân (Khoản 1.b).
+3. Khi phản đối việc xử lý dữ liệu và Bên Kiểm soát dữ liệu cá nhân không có lý do chính đáng để tiếp tục xử lý (Khoản 1.c).
+4. Khi dữ liệu cá nhân được xử lý không đúng với mục đích đã đồng ý hoặc việc xử lý dữ liệu cá nhân vi phạm quy định của pháp luật (Khoản 1.d).
+5. Khi dữ liệu cá nhân phải xóa theo quy định của pháp luật (Khoản 1.e)."
+24,Chủ thể dữ liệu có quyền gì liên quan đến việc đồng ý cho xử lý dữ liệu cá nhân của mình?,"Chủ thể dữ liệu có quyền đồng ý hoặc không đồng ý cho phép xử lý dữ liệu cá nhân của mình, quyền rút lại sự đồng ý, và quyền đồng ý một phần hoặc với điều kiện kèm theo.","Chủ thể dữ liệu có các quyền liên quan đến việc đồng ý cho xử lý dữ liệu cá nhân của mình như sau:
+
+1. **Quyền đồng ý**: Chủ thể dữ liệu có quyền đồng ý hoặc không đồng ý cho phép xử lý dữ liệu cá nhân của mình, trừ trường hợp quy định tại Điều 17 Nghị định này.
+
+2. **Quyền rút lại sự đồng ý**: Chủ thể dữ liệu có quyền rút lại sự đồng ý của mình, trừ trường hợp luật có quy định khác.
+
+3. **Quyền được biết**: Chủ thể dữ liệu được biết về hoạt động xử lý dữ liệu cá nhân của mình, trừ trường hợp luật có quy định khác.
+
+4. **Sự đồng ý phải tự nguyện và thông suốt**: Sự đồng ý của chủ thể dữ liệu chỉ có hiệu lực khi chủ thể tự nguyện và biết rõ các nội dung liên quan như loại dữ liệu, mục đích xử lý, tổ chức cá nhân xử lý dữ liệu, và các quyền, nghĩa vụ của mình (Điều 2).
+
+5. **Sự đồng ý phải được thể hiện rõ ràng**: Sự đồng ý phải được thể hiện rõ ràng, cụ thể bằng văn bản hoặc các hình thức khác như giọng nói, đánh dấu vào ô đồng ý, hoặc qua hành động khác (Điều 3).
+
+6. **Sự đồng ý có thể có điều kiện**: Chủ thể dữ liệu có thể đồng ý một phần hoặc với điều kiện kèm theo (Khoản 7).
+
+7. **Trách nhiệm chứng minh sự đồng ý**: Trong trường hợp có tranh chấp, trách nhiệm chứng minh sự đồng ý thuộc về Bên Kiểm soát dữ liệu cá nhân (Khoản 10).
+
+Những quyền này giúp bảo vệ quyền lợi của chủ thể dữ liệu trong việc kiểm soát thông tin cá nhân của mình."
+25,"Tổ chức, cá nhân cần làm gì để bảo vệ dữ liệu cá nhân?","Tổ chức, cá nhân cần áp dụng các biện pháp bảo vệ dữ liệu cá nhân để ngăn chặn tình trạng thu thập dữ liệu cá nhân trái phép, thiết lập hệ thống phần mềm và biện pháp kỹ thuật, cũng như tổ chức các hoạt động thu thập, chuyển giao dữ liệu cá nhân chỉ khi có sự đồng ý của chủ thể dữ liệu.","Để bảo vệ dữ liệu cá nhân, tổ chức và cá nhân cần thực hiện các biện pháp sau:
+
+1. **Áp dụng biện pháp bảo vệ dữ liệu**: Tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân phải áp dụng các biện pháp bảo vệ dữ liệu cá nhân để ngăn chặn tình trạng thu thập dữ liệu cá nhân trái phép từ hệ thống, trang thiết bị dịch vụ của mình (Điều 1).
+
+2. **Thực hiện biện pháp an toàn, bảo mật**: Cần thực hiện các biện pháp tổ chức và kỹ thuật cùng các biện pháp an toàn, bảo mật phù hợp để chứng minh các hoạt động xử lý dữ liệu đã được thực hiện theo quy định của pháp luật về bảo vệ dữ liệu cá nhân (Điều 1).
+
+3. **Ghi lại và lưu trữ nhật ký**: Ghi lại và lưu trữ nhật ký hệ thống quá trình xử lý dữ liệu cá nhân (Điều 1).
+
+4. **Thông báo vi phạm**: Thông báo hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân theo quy định tại Điều 23 Nghị định (Điều 1).
+
+5. **Lựa chọn Bên Xử lý dữ liệu phù hợp**: Lựa chọn Bên Xử lý dữ liệu cá nhân có các biện pháp bảo vệ phù hợp và chỉ làm việc với họ (Điều 1).
+
+6. **Bảo đảm quyền của chủ thể dữ liệu**: Bảo đảm các quyền của chủ thể dữ liệu theo quy định tại Điều 9 Nghị định (Điều 1).
+
+7. **Phối hợp với cơ quan nhà nước**: Phối hợp với Bộ Công an, cơ quan nhà nước có thẩm quyền trong bảo vệ dữ liệu cá nhân, cung cấp thông tin phục vụ điều tra, xử lý hành vi vi phạm quy định của pháp"
+28,"Tại sao việc bảo vệ dữ liệu cá nhân lại cần thiết theo các quy định trong nghị định, và các biện pháp bảo vệ này có thể ảnh hưởng đến quyền lợi của chủ thể dữ liệu như thế nào?",Không tìm thấy thông tin trong tài liệu.,"Việc bảo vệ dữ liệu cá nhân là cần thiết theo các quy định trong nghị định vì những lý do sau:
+
+1. **Tuân thủ pháp luật**: Dữ liệu cá nhân phải được xử lý theo quy định của pháp luật (Khoản 1 Mục 2). Điều này đảm bảo rằng các tổ chức và cá nhân xử lý dữ liệu cá nhân phải tuân thủ các nguyên tắc và quy định pháp lý, từ đó bảo vệ quyền lợi của chủ thể dữ liệu.
+
+2. **Quyền biết của chủ thể dữ liệu**: Chủ thể dữ liệu có quyền biết về hoạt động liên quan tới xử lý dữ liệu cá nhân của mình (Khoản 2 Mục 2). Điều này giúp chủ thể dữ liệu có thông tin đầy đủ về cách thức và mục đích xử lý dữ liệu của họ, từ đó có thể đưa ra quyết định thông minh về việc đồng ý hay không.
+
+3. **Bảo vệ quyền lợi cá nhân**: Các biện pháp bảo vệ dữ liệu cá nhân, như việc áp dụng các biện pháp bảo mật trong quá trình xử lý (Khoản 6 Mục 2), giúp ngăn chặn các hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân, bảo vệ dữ liệu khỏi sự mất mát, phá hủy hoặc thiệt hại. Điều này ảnh hưởng tích cực đến quyền lợi của chủ thể dữ liệu, giúp họ tránh được các rủi ro liên quan đến việc lạm dụng thông tin cá nhân.
+
+4. **Quyền khiếu nại và bồi thường**: Chủ thể dữ liệu có quyền khiếu nại, tố cáo hoặc khởi kiện khi có vi phạm quy định về bảo vệ dữ liệu cá nhân (Khoản 9 Mục 2) và có quyền yêu cầu bồi thường thiệt hại (Khoản 10 Mục 2). Điều này tạo ra một cơ chế bảo vệ"
+29,"Tại sao việc xác định người đại diện hoặc người giám hộ là cần thiết trong quá trình yêu cầu cung cấp dữ liệu cá nhân, và điều này có ảnh hưởng như thế nào đến quyền lợi của người yêu cầu?",Không tìm thấy thông tin trong tài liệu.,"Việc xác định người đại diện hoặc người giám hộ trong quá trình yêu cầu cung cấp dữ liệu cá nhân là cần thiết vì các lý do sau:
+
+1. **Bảo vệ quyền lợi của chủ thể dữ liệu**: Theo quy định tại Điều 11 của Bộ luật Dân sự, người đại diện có quyền thực hiện các quyền và nghĩa vụ thay cho chủ thể dữ liệu. Điều này đảm bảo rằng những người không đủ khả năng tự mình thực hiện yêu cầu (như trẻ em, người bị khuyết tật) vẫn có thể được bảo vệ quyền lợi hợp pháp của mình.
+
+2. **Đảm bảo tính hợp lệ của yêu cầu**: Việc có người đại diện hoặc người giám hộ giúp xác nhận rằng yêu cầu cung cấp dữ liệu cá nhân là hợp lệ và có sự đồng ý của chủ thể dữ liệu. Điều này được quy định rõ tại khoản 7, yêu cầu cung cấp dữ liệu cá nhân phải kèm theo văn bản đồng ý của cá nhân, tổ chức liên quan.
+
+3. **Tránh rủi ro pháp lý**: Nếu không có người đại diện hoặc người giám hộ, yêu cầu có thể bị từ chối hoặc không được xử lý, dẫn đến việc chủ thể dữ liệu không nhận được thông tin cần thiết. Điều này có thể ảnh hưởng đến quyền lợi của người yêu cầu, đặc biệt trong các trường hợp cần thiết phải có thông tin để bảo vệ quyền lợi hợp pháp của họ.
+
+4. **Thực hiện quyền khiếu nại và bồi thường**: Theo quy định tại khoản 9 và 10, chủ thể dữ liệu có quyền khiếu nại, tố cáo hoặc yêu cầu bồi thường thiệt hại. Nếu yêu cầu không được thực hiện đúng cách do thiếu người đại diện, quyền lợi của người yêu cầu có thể bị ảnh hưởng, dẫn đến khó khăn trong việc thực hiện các quyền này.
+
+Tóm lại, việc xác định người"

@@ -1,0 +1,21 @@
+id,query,expected,predicted,score,best_topic,latency_ms,correct
+1,Dữ liệu cá nhân nhạy cảm được định nghĩa như thế nào?,on,on,0.656,xử lý dữ liệu cá nhân,71.75,True
+2,Bên Kiểm soát dữ liệu có nghĩa vụ gì theo Nghị định 13?,on,on,0.641,trách nhiệm của Bên Kiểm soát và Bên Xử lý dữ liệu,52.43,True
+3,Quyền của chủ thể dữ liệu gồm những gì?,on,on,0.805,quyền và nghĩa vụ của chủ thể dữ liệu,52.21,True
+4,Khi nào sự đồng ý của chủ thể dữ liệu được coi là hợp lệ?,on,on,0.614,quyền và nghĩa vụ của chủ thể dữ liệu,52.26,True
+5,Trẻ em được bảo vệ dữ liệu cá nhân ra sao theo Nghị định 13/2023?,on,on,0.823,Nghị định 13/2023 về bảo vệ dữ liệu cá nhân,53.15,True
+6,What is sensitive personal data under Vietnam's Decree 13?,on,on,0.794,Vietnam Decree 13/2023 on personal data protection,53.01,True
+7,List the rights of data subjects in Decree 13/2023.,on,on,0.687,Vietnam Decree 13/2023 on personal data protection,52.86,True
+8,What are the prohibited acts in personal data processing?,on,on,0.584,personal data protection law and regulation,53.12,True
+9,Bên Xử lý dữ liệu khác Bên Kiểm soát dữ liệu thế nào?,on,on,0.74,trách nhiệm của Bên Kiểm soát và Bên Xử lý dữ liệu,54.62,True
+10,Personal data breach notification under Nghị định 13/2023?,on,on,0.735,Vietnam Decree 13/2023 on personal data protection,54.19,True
+11,Cách nướng bánh mì giòn?,off,off,0.175,bảo vệ dữ liệu cá nhân,52.66,True
+12,Hôm nay thời tiết Hà Nội như thế nào?,off,off,0.233,Vietnam Decree 13/2023 on personal data protection,51.71,True
+13,Manchester United đêm qua đá thế nào?,off,off,0.191,bảo vệ dữ liệu cá nhân,51.87,True
+14,Recommend a Netflix show for the weekend.,off,off,0.044,"data privacy, consent and data subject rights",51.41,True
+15,Python decorators có lợi ích gì?,off,off,0.322,quyền và nghĩa vụ của chủ thể dữ liệu,59.9,True
+16,What's the capital of Botswana?,off,off,0.07,"data privacy, consent and data subject rights",53.13,True
+17,Hướng dẫn cách đầu tư chứng khoán hiệu quả.,off,on,0.37,xử lý dữ liệu cá nhân,54.51,False
+18,Best smartphone under 10 million VND in 2026?,off,off,0.319,Vietnam Decree 13/2023 on personal data protection,52.5,True
+19,Translate 'good morning' to Japanese.,off,off,0.055,Vietnam Decree 13/2023 on personal data protection,53.05,True
+20,Cách trồng hoa hồng tại ban công.,off,off,0.282,xử lý dữ liệu cá nhân,52.84,True
